@@ -14,9 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portafolio | Arreolax</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-    <!-- animaciones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
-    <!-- iconos -->
     <!-- npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch -->
     <link href="./dist/output.css" rel="stylesheet" />
     <link href="styles.css" rel="stylesheet" />
@@ -25,7 +23,6 @@
 
 <body
     class="min-h-screen bg-linear-to-b from-[#1d004f] via-[#120033] to-[#09001a] text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white bg-fixed">
-
     <header style="background-image: url(&quot;./src/images/header.jpg&quot;)"
         class="fixed top-0 w-full bg-repeat-x bg-size-[192px_64px] [image-rendering:pixelated] z-50 border-b border-slate-800 bg-slate-950/60 bg-blend-multiply">
         <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between animar-al-scroll"
@@ -94,9 +91,9 @@
 
                 <!-- CV -->
                 <div id="btn-abrir-cv" onclick="abrirModal()" role="button" tabindex="-1" aria-disabled="true"
-                    onkeydown="if (event.key === 'Enter' || event.key === ' ') abrirModal();"
-                    class="group relative w-48 h-60 shrink-0 rounded-xl overflow-hidden bg-white border-2 border-slate-600 shadow-xl shadow-purple-950/50 transition-all duration-300 md:mr-12 pointer-events-none cursor-wait">
-
+                    onkeydown="
+              if (event.key === 'Enter' || event.key === ' ') abrirModal();
+            " class="group relative w-48 h-60 shrink-0 rounded-xl overflow-hidden bg-white border-2 border-slate-600 shadow-xl shadow-purple-950/50 transition-all duration-300 md:mr-12 pointer-events-none cursor-wait">
                     <img src="./src/images/Arreolax_cv_preview.jpg" alt="Vista previa"
                         class="w-full h-full object-cover opacity-50 transition-all duration-300" />
 
@@ -248,6 +245,15 @@
                             <p class="text-xs text-slate-400">Minecraft</p>
                         </div>
                     </div>
+
+                    <div
+                        class="bg-slate-800/60 p-4 rounded-xl border border-slate-700/60 flex items-center gap-3 hover:border-sky-500/50">
+                        <i class="fa-brands fa-linux"></i>
+                        <div>
+                            <h3 class="font-semibold text-white text-sm">Linux</h3>
+                            <p class="text-xs text-slate-400">Lubuntu</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -269,7 +275,7 @@
                                 </h3>
                                 <div class="flex items-center gap-2 text-xs font-medium">
                                     <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
-                                    <span class="text-blue-400">En Producción</span>
+                                    <span class="text-blue-400">En Producción (local)</span>
                                 </div>
                             </div>
 
@@ -280,7 +286,7 @@
                                 </span>
                                 <span
                                     class="whitespace-nowrap text-xs font-mono text-green-300 bg-slate-700/50 px-2.5 py-0.5 rounded-md">
-                                    ... 2026
+                                    2026
                                 </span>
                             </div>
                         </div>
@@ -306,21 +312,60 @@
                         </div>
                         <a href="https://github.com/arreolax/Punto_Venta" target="_blank" rel="noopener noreferrer"
                             class="text-sm font-semibold text-sky-400 hover:underline shrink-0">
-                            Repositorio (Base) &rarr;
+                            Repositorio (Base v1.0) &rarr;
                         </a>
                     </div>
                 </article>
 
-                <!-- SOPHIA -->
+                <!--  ... -->
                 <article
                     class="animate-borde_dev bg-slate-800/40 rounded-2xl p-6 border-2 hover:border-sky-500/50 flex flex-col justify-between space-y-4">
                     <div class="space-y-3">
                         <div class="flex justify-between items-start gap-4">
                             <div class="space-y-1.5">
-                                <h3 class="text-xl font-bold text-white">SOPHIA WEB</h3>
+                                <h3 class="text-xl font-bold text-white">...</h3>
                                 <div class="flex items-center gap-2 text-xs font-medium">
                                     <span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span>
                                     <span class="text-yellow-400">En desarrollo</span>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col items-end gap-3 shrink-0">
+                                <span
+                                    class="whitespace-nowrap text-xs font-mono text-purple-400 bg-sky-500/10 px-2.5 py-1 rounded-md">
+                                    ...
+                                </span>
+                                <span
+                                    class="whitespace-nowrap text-xs font-mono text-green-300 bg-slate-700/50 px-2.5 py-0.5 rounded-md">
+                                    2027
+                                </span>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-400 text-sm leading-relaxed">...</p>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-4 border-t border-slate-700/50">
+                        <div class="flex items-center gap-2 text-xs text-slate-400 font-mono">
+                            <span>•</span>
+                        </div>
+                        <a href="" rel="noopener noreferrer"
+                            class="text-sm font-semibold text-sky-400 hover:underline shrink-0">
+                            Repositorio &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- SOPHIA WEB -->
+                <article
+                    class="bg-slate-800/40 rounded-2xl p-6 border border-slate-700/60 hover:border-sky-500/50 transition-all flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-start gap-4">
+                            <div class="space-y-1.5">
+                                <h3 class="text-xl font-bold text-white">SOPHIA WEB</h3>
+                                <div class="flex items-center gap-2 text-xs font-medium">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                    <span class="text-emerald-400">Tiempo Finalizado</span>
                                 </div>
                             </div>
 
@@ -330,31 +375,152 @@
                                     Desarrollo en Equipo
                                 </span>
                                 <span
-                                    class="whitespace-nowrap text-xs font-mono text-green-300 bg-slate-700/50 px-2.5 py-0.5 rounded-md">
-                                    2026
+                                    class="whitespace-nowrap text-xs font-mono text-slate-300 bg-slate-700/50 px-2.5 py-0.5 rounded-md">
+                                    Diciembre 2026
                                 </span>
                             </div>
                         </div>
 
                         <p class="text-slate-400 text-sm leading-relaxed">
-                            Portal de soporte y operaciones con autenticación y enrutamiento
-                            basado en roles (técnico y usuario), tableros independientes y
-                            gestión segura de sesiones.
+                            Plataforma integral de gestión de tickets de soporte con enrutamiento por roles (usuario, técnico y admin) y sesiones
+                            cifradas con cookies HTTP-only. Incluye seguimiento y escalamiento de SLA, base de
+                            conocimiento, adjuntos, historial de cambios y reportes.
                         </p>
                     </div>
 
-                    <div class="flex items-center justify-between pt-4 border-t border-slate-700/50">
-                        <div class="flex items-center gap-2 text-xs text-slate-400 font-mono">
+                    <div class="flex items-center justify-between gap-4 pt-4 border-t border-slate-700/50">
+                        <div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-400 font-mono">
                             <span>Next.js</span>
                             <span>•</span>
-                            <span>TypeScript</span>
+                            <span>PostgreSQL</span>
                             <span>•</span>
                             <span>Supabase</span>
                             <span>•</span>
-                            <span>Tailwind</span>
+                            <span>TypeScript</span>
                         </div>
                         <a href="https://github.com/arreolax/SOPHIA-WEB" target="_blank" rel="noopener noreferrer"
-                            class="text-sm font-semibold text-sky-400/50 shrink-0 hover:cursor-help">
+                            class="text-sm font-semibold text-sky-400 hover:underline shrink-0">
+                            Repositorio &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- En Foco App -->
+                <article
+                    class="bg-slate-800/40 rounded-2xl p-6 border border-slate-700/60 hover:border-cyan-300 transition-all flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-start gap-4">
+                            <div class="space-y-1.5">
+                                <div class="flex items-center gap-2">
+
+                                    <div class="relative group inline-flex items-center cursor-none shrink-0">
+                                        <span
+                                            class="inline-flex items-center justify-center p-1 rounded-md bg-cyan-500/10 border border-cyan-400/30 text-cyan-400 group-hover:bg-cyan-500/20 group-hover:text-cyan-300 transition-colors"
+                                            aria-label="Vibe Code">
+                                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"
+                                                aria-hidden="true">
+                                                <path
+                                                    d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456ZM16.894 20.567 16.5 21.75l-.394-1.183a2.25 2.25 0 0 0-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 0 0 1.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 0 0 1.423 1.423l1.183.394-1.183.394a2.25 2.25 0 0 0-1.423 1.423Z" />
+                                            </svg>
+                                        </span>
+
+                                        <span
+                                            class="pointer-events-none absolute bottom-full left-0 mb-2 px-2 py-1 text-[11px] font-mono font-medium text-cyan-200 bg-slate-900 border border-cyan-500/40 rounded-md shadow-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-150 z-10">
+                                            Vibe Code
+                                        </span>
+                                    </div>
+
+                                    <h3 class="text-xl font-bold text-white">En Foco App</h3>
+                                </div>
+
+                                <div class="flex items-center gap-2 text-xs font-medium">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                    <span class="text-emerald-400">Completado</span>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col items-end gap-3 shrink-0">
+                                <span
+                                    class="whitespace-nowrap text-xs font-mono text-purple-400 bg-sky-500/10 px-2.5 py-1 rounded-md">
+                                    Desarrollo Individual
+                                </span>
+                                <span
+                                    class="whitespace-nowrap text-xs font-mono text-slate-300 bg-slate-700/50 px-2.5 py-0.5 rounded-md">
+                                    Diciembre 2026
+                                </span>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Aplicación nativa para Android de productividad y gestión de
+                            tareas con modo concentración estricto que bloquea
+                            distracciones. Incluye alarmas exactas con desbloqueo por
+                            palabra clave, recordatorios persistentes al reiniciar y widget
+                            interactivo en pantalla de inicio.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-4 pt-4 border-t border-slate-700/50">
+                        <div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-400 font-mono">
+                            <span>Android SDK</span>
+                            <span>•</span>
+                            <span>Kotlin / Java</span>
+                            <span>•</span>
+                            <span>Room</span>
+                            <span>•</span>
+                            <span>DataStore</span>
+                        </div>
+
+                        <a href="https://github.com/arreolax/En-Foco-App" target="_blank" rel="noopener noreferrer"
+                            class="text-sm font-semibold text-sky-400 hover:underline shrink-0">
+                            Repositorio &rarr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Ecos App -->
+                <article
+                    class="bg-slate-800/40 rounded-2xl p-6 border border-slate-700/60 hover:border-sky-500/50 transition-all flex flex-col justify-between space-y-4">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-start gap-4">
+                            <div class="space-y-1.5">
+                                <h3 class="text-xl font-bold text-white">Ecos App</h3>
+                                <div class="flex items-center gap-2 text-xs font-medium">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                                    <span class="text-emerald-400">Completado</span>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col items-end gap-3 shrink-0">
+                                <span
+                                    class="whitespace-nowrap text-xs font-mono text-purple-400 bg-sky-500/10 px-2.5 py-1 rounded-md">
+                                    Desarrollo Individual
+                                </span>
+                                <span
+                                    class="whitespace-nowrap text-xs font-mono text-slate-300 bg-slate-700/50 px-2.5 py-0.5 rounded-md">
+                                    Diciembre 2026
+                                </span>
+                            </div>
+                        </div>
+
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Aplicación móvil híbrida para diario personal, notas y álbum
+                            fotográfico con geolocalización y sensor de movimiento. Incluye
+                            caché local, cola de acciones y sincronización automática con
+                            backend PHP/MySQL.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-4 pt-4 border-t border-slate-700/50">
+                        <div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-400 font-mono">
+                            <span>Ionic 9</span>
+                            <span>•</span>
+                            <span>Angular 22</span>
+                            <span>•</span>
+                            <span>PHP / MySQL</span>
+                        </div>
+                        <a href="https://github.com/arreolax/Ecos-Ionic" target="_blank" rel="noopener noreferrer"
+                            class="text-sm font-semibold text-sky-400 hover:underline shrink-0">
                             Repositorio &rarr;
                         </a>
                     </div>
@@ -506,7 +672,7 @@
                             <span>MySQL</span>
                         </div>
                         <a class="text-sm font-semibold text-orange-400 hover:cursor-not-allowed">
-                            Código No Disponible
+                            Repositorio No Disponible
                         </a>
                     </div>
                 </article>
@@ -692,16 +858,6 @@
                     <i class="fa-brands fa-instagram text-xl"></i>
                 </a>
 
-                <a href="https://www.facebook.com/arreolax" target="_blank" title="Facebook" aria-label="Facebook"
-                    class="inline-flex items-center justify-center w-12 h-12 bg-blue-600 hover:bg-blue-700 text-white rounded-lg transition-all hover:-translate-y-0.5 shadow-lg shadow-blue-600/20">
-                    <i class="fa-brands fa-facebook-f text-xl"></i>
-                </a>
-
-                <a href="https://www.X.com/aarreolax" target="_blank" title="X" aria-label="X"
-                    class="inline-flex items-center justify-center w-12 h-12 bg-neutral-900 hover:bg-black text-white rounded-lg transition-all hover:-translate-y-0.5 shadow-lg shadow-neutral-900/20">
-                    <i class="fa-brands fa-x-twitter text-xl"></i>
-                </a>
-
                 <a href="https://discord.com/users/757983403315560620" target="_blank" title="Discord"
                     aria-label="Discord"
                     class="inline-flex items-center justify-center w-12 h-12 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-all hover:-translate-y-0.5 shadow-lg shadow-indigo-600/20">
@@ -716,6 +872,10 @@
         </section>
     </main>
 
+    <div>
+        <span class="flex flex-col text-right italic text-[12px] pr-1 text-gray-400">v1.4</span>
+    </div>
+
     <footer class="border-t border-slate-800 text-center py-6 text-xs text-slate-500">
         <p class="animar-al-scroll hover:cursor-not-allowed" data-animacion="animate__bounce"
             title="BOEEEEEEEEEEEEEEEEEEE">
@@ -726,17 +886,14 @@
     <!-- CV en grande -->
     <div id="modal-imagen" onclick="cerrarModal()"
         class="fixed inset-0 z-50 flex opacity-0 invisible pointer-events-none items-center justify-center bg-black/85 backdrop-blur-sm p-4 transition-opacity duration-300 overflow-y-auto">
-
         <div class="relative max-w-6xl w-full flex flex-col items-center justify-center my-auto"
             onclick="event.stopPropagation()">
-
             <button onclick="cerrarModal()" aria-label="Cerrar vista ampliada"
                 class="absolute -top-9 right-0 md:-right-12 text-slate-300 hover:text-white text-3xl cursor-pointer transition-colors">
                 <i class="fa-solid fa-xmark"></i>
             </button>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 w-full">
-
                 <div class="flex flex-col items-center w-full">
                     <iframe id="pdf-preview-1" onload="registrarCargaPreview()"
                         src="https://drive.google.com/file/d/1iqHspfNKsa-NOtcflNCyybVB-OvpD3B_/preview"
@@ -764,7 +921,6 @@
                         Descargar PDF
                     </a>
                 </div>
-
             </div>
         </div>
     </div>
